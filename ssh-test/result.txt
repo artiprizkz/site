@@ -1,0 +1,15 @@
+date: Tue Dec  1 16:16:23 UTC 2026
+OpenSSH_10.2p1 Ubuntu-2ubuntu3.8, OpenSSL 3.5.5 27 Jan 2026
+--- banner
+SSH-2.0-RebexSSH_8.0.9820
+no banner
+
+--- sftp
+Warning: Permanently added 'test.rebex.net' (ED25519) to the list of known hosts.
+Welcome to test.rebex.net! See https://test.rebex.net/ for more information.
+sftp> pwd
+Remote working directory: /
+sftp> ls -l
+drwx------ 2 demo users          0 Mar 31  2023 pub
+-rw------- 1 demo users        379 Sep 19  2023 readme.txt
+sftp> bye
